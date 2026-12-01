@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>حلّها صح مع مريم | التقييمات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="الرئيسية">
+      <span class="brand-mark">ب</span><span><b>حلّها صح <em>مع مريم</em></b><small>مكتبة تقييمات تانية بكالوريا</small></span>
+    </a>
+    <span class="offline-pill"><i></i> يعمل بدون إنترنت</span>
+  </header>
+
+  <main class="shell">
+    <section id="homePage" class="page active">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="spark"></span> مع مريم.. طريقك للتفوق</span>
+          <h1>ذاكر بذكاء،<br><span>وتقدّم بثقة.</span></h1>
+          <p>كل تقييمات تانية بكالوريا في مكان واحد. اختر مادتك وابدأ التدريب في أي وقت، حتى بدون إنترنت.</p>
+          <button class="primary-btn" id="startBtn">ابدأ الحل <span>←</span></button>
+          <div class="hero-note"><span class="check">✓</span> ملفاتك محفوظة على جهازك • لا يحتاج اتصالًا بالإنترنت</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="book-visual"><div class="book-spine"></div><div class="book-lines"></div><div class="book-seal">ب</div></div>
+          <div class="float-card card-top"><span>✦</span><div><b>12</b><small>تقييم لكل مادة</small></div></div>
+          <div class="float-card card-bottom"><span>✓</span><div><b>5 مواد</b><small>محتوى منظم</small></div></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div><b>5</b><span>مواد دراسية</span></div><div><b>60</b><span>مكانًا للتقييمات</span></div><div><b>100%</b><span>بدون إنترنت</span></div>
+      </div>
+      <div class="section-heading"><div><span class="eyebrow">ابدأ من هنا</span><h2>مكتبتك الدراسية</h2></div><span class="muted">اختر المادة المناسبة</span></div>
+      <div class="subject-grid" id="homeSubjects"></div>
+    </section>
+
+    <section id="subjectsPage" class="page">
+      <button class="back-link" data-back="homePage">→ الرئيسية</button>
+      <div class="page-heading"><span class="eyebrow">الخطوة الأولى</span><h1>اختر <span>المادة</span></h1><p>حدد المادة التي تريد مراجعة تقييماتها.</p></div>
+      <div class="subject-grid" id="subjectSubjects"></div>
+    </section>
+
+    <section id="evaluationsPage" class="page">
+      <button class="back-link" data-back="subjectsPage">→ المواد</button>
+      <div class="page-heading"><span class="eyebrow">مكتبة المادة</span><h1 id="selectedSubjectTitle">التقييمات</h1><p>اختر رقم التقييم لفتح ملف الحل بصيغة PDF.</p></div>
+      <div class="evaluation-summary"><div class="summary-icon" id="summaryIcon">📘</div><div><b id="summaryName">المادة</b><small>12 تقييمًا متاحًا للإضافة</small></div><span class="summary-count">01 — 12</span></div>
+      <div class="evaluation-grid" id="evaluationGrid"></div>
+      <p class="tip"><span>ⓘ</span> إذا لم تضف ملف PDF للتقييم بعد، سيظهر لك تنبيه يوضح اسم الملف المطلوب ومكانه.</p>
+    </section>
+  </main>
+
+  <footer><span>حلّها صح <b>مع مريم</b></span><span>صُمم لمساعدتك على التفوق</span></footer>
+
+  <div class="pdf-overlay" id="pdfOverlay" aria-hidden="true">
+    <div class="pdf-window">
+      <div class="pdf-toolbar">
+        <div class="pdf-title"><span class="pdf-file-icon">PDF</span><div><b id="pdfTitle">التقييم</b><small id="pdfSubtitle">ملف الحل</small></div></div>
+        <div class="pdf-actions"><a id="openPdf" class="tool-btn" target="_blank" rel="noopener">فتح في تبويب جديد ↗</a><button class="tool-btn close-btn" id="closePdf">إغلاق ✕</button></div>
+      </div>
+      <iframe id="pdfFrame" title="ملف التقييم PDF"></iframe>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
